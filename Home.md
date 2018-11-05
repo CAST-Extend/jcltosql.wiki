@@ -30,7 +30,7 @@ This extension provides automated configuration for JCL to SQL Object link creat
 # In what situation should you install this extension?
 When your Mainframe application contains JCL's accessing DB2 for z/OS database.
 The following pattern is supported:    
-- DB2 DCLGEN are delivered, and SQL Analyzer is used to analyse the DDL.
+- DB2 DDL's are delivered, and SQL Analyzer is used to analyse the DDL.
 
 
 <a name="aipcompatibility"></a>
