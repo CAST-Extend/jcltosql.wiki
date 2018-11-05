@@ -105,7 +105,7 @@ New links will be created.
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![JCL DB2 Table](https://github.com/CAST-Extend/com.castsoftware.labs.jcl.to.sql/blob/master/jclsql_links.png?raw=true)
+![JCL DB2 Table](https://github.com/CAST-Extend/jcltosql/blob/master/jcltosql.JPG)
 
 
 <a name="rules"></a>
