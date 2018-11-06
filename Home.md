@@ -31,6 +31,9 @@ When your Mainframe application contains JCL's accessing DB2 for z/OS database.
 The following pattern is supported:    
 - DB2 DDL's are delivered, and SQL Analyzer is used to analyse the DDL.
 
+Use Cases of Extension:
+- Impact Analysis
+- Function Point Counting
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
