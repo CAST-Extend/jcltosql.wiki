@@ -97,9 +97,9 @@ New links will be created.
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | useSelectlink        | JCL Step  | Table or View   |  Select Link if query contains Select DML  |
-| useInsertlink        | JCL Step  | Table or View   |  Insert Link if query contains Select DML  |
-| useDeletelink        | JCL Step  | Table or View   |  Delete Link if query contains Select DML  |
-| useUpdatelink        | JCL Step  | Table or View   |  Update Link if query contains Select DML  |
+| useInsertlink        | JCL Step  | Table or View   |  Insert Link if query contains Insert DML  |
+| useDeletelink        | JCL Step  | Table or View   |  Delete Link if query contains Delete DML  |
+| useUpdatelink        | JCL Step  | Table or View   |  Update Link if query contains Update DML  |
 
 
 <a name="graphical"></a>
