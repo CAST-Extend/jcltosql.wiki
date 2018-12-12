@@ -131,3 +131,5 @@ none
 * Initial version
 ## Version 1.0.1 Release Notes
 * Added a info statement
+## Version 1.0.2 Release Notes
+* Fixed a small bug
