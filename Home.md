@@ -133,3 +133,5 @@ none
 * Added a info statement
 ## Version 1.0.2 Release Notes
 * Fixed a small bug
+## Version 1.0.3 Release Notes
+* updated sql parser file
